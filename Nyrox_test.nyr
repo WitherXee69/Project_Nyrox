@@ -1,0 +1,11 @@
+set var1 = 123
+set var3 = "nfkijen"
+set var4 = 'skdjdak'
+set var5 = "233332"
+set var6 = 4.302
+set var7 = $var6 + $var1
+
+type $var6
+
+emit("Hello")
+emit($var7)
